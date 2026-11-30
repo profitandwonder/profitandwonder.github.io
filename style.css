@@ -57,6 +57,10 @@ p { margin: 0 0 1em; }
   background: var(--ink); color: var(--paper); font-weight: 800; text-decoration: none;
 }
 .button:hover { background: var(--teal-deep); color: var(--paper); }
+.button.alt { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.button.alt:hover { background: var(--ink); color: var(--paper); }
+.follow { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+.follow .button { margin-top: 0; }
 
 .stage { display: flex; align-items: flex-end; justify-content: center; gap: clamp(8px, 3vw, 40px); margin: clamp(32px, 6vw, 64px) auto 0; max-width: 860px; padding: 0 var(--gutter) 40px; }
 .stage figure { margin: 0; position: relative; }
@@ -83,6 +87,8 @@ p { margin: 0 0 1em; }
   display: grid; place-items: center; font-size: 19px; color: #fff; background: var(--teal);
 }
 .questions li:nth-child(odd)::before { background: var(--gold); }
+.questions a { color: inherit; text-decoration: none; }
+.questions a:hover { color: var(--teal-deep); text-decoration: underline; }
 .wonder .outro { margin-top: 36px; color: var(--muted); max-width: 52ch; }
 
 /* How the videos work: plain prose in two columns, on the mint side of the palette. */
@@ -97,6 +103,14 @@ p { margin: 0 0 1em; }
 .app dl { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 56px; margin: 28px 0 0; }
 .app dt { font-weight: 800; }
 .app dd { margin: 4px 0 0; color: var(--muted); }
+.app.quiet { padding: 40px 0; font-size: 15px; color: var(--muted); }
+.app.quiet h2 { font-size: 20px; color: var(--muted); }
+.app.quiet dl { gap: 14px 40px; margin-top: 18px; }
+.app.quiet dt { color: var(--muted); }
+/* Follow box on video pages: the subscribe ask after the player. */
+.follow-box { background: var(--mint); border-radius: 18px; padding: 22px 26px; margin: 28px 0; }
+.follow-box p { margin: 0; font-weight: 800; }
+.follow-box .follow { justify-content: flex-start; margin-top: 14px; }
 
 /* Footer */
 .site-footer { border-top: 2px solid var(--peach); padding: 26px 0 40px; color: var(--muted); font-size: 15px; }
@@ -165,6 +179,7 @@ a:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; border-ra
 .hint { color: var(--muted); font-size: 15px; }
 .t-chapter h3 { margin: 28px 0 10px; }
 .transcript p { display: grid; grid-template-columns: 3.4em 1fr; gap: 10px; margin: 0 0 8px; max-width: 68ch; }
+.transcript p.hint { display: block; margin-bottom: 14px; }
 .t-chapter h3 .ts { margin-right: 8px; }
 .ts { color: var(--teal-deep); font-variant-numeric: tabular-nums; font-size: 0.9em; font-weight: 800; text-decoration: none; }
 .ts:hover { text-decoration: underline; }
